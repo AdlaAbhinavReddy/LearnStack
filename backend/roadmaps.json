@@ -1,0 +1,160 @@
+[
+  {
+    "slug": "frontend",
+    "title": "Frontend",
+    "description": "HTML, CSS and JavaScript to build websites.",
+    "practice": {
+      "title": "Practice HTML on freeCodeCamp",
+      "url": "https://www.freecodecamp.org/learn/2022/responsive-web-design/learn-html-by-building-a-cat-photo-app/step-1"
+    },
+    "resources": [
+      {
+        "title": "HTML & CSS",
+        "channel": "Kevin Powell",
+        "level": "Beginner",
+        "type": "playlist",
+        "id": "PL4-IK0AVhVjOJs_UjdQeyEZ_cmEV3uJvx"
+      },
+      {
+        "title": "JavaScript",
+        "channel": "Programming with Mosh",
+        "level": "Beginner",
+        "type": "video",
+        "id": "W6NZfCO5SIk"
+      }
+    ]
+  },
+  {
+    "slug": "react",
+    "title": "React",
+    "description": "Build modern user interfaces.",
+    "resources": [
+      {
+        "title": "React Tutorial",
+        "channel": "Web Dev Simplified",
+        "level": "Beginner",
+        "type": "playlist",
+        "id": "PLZlA0Gpn_vH8EtggFGERCwMY5u5hOjf-h"
+      },
+      {
+        "title": "React Tutorial",
+        "channel": "Net Ninja",
+        "level": "Beginner",
+        "type": "playlist",
+        "id": "PL4cUxeGkcC9i0_2FF-WhtRIfIJ1lXlTZR"
+      }
+    ]
+  },
+  {
+    "slug": "python",
+    "title": "Python",
+    "description": "Start programming with Python.",
+    "resources": [
+      {
+        "title": "Python Course",
+        "channel": "CodewithSwaroop",
+        "level": "Beginner",
+        "type": "playlist",
+        "id": "PLS8lzSv6JRJ2OC7KVp05jqtY4MgLsitdX"
+      },
+      {
+        "title": "Python Course",
+        "channel": "Shradha Khapra",
+        "level": "Beginner",
+        "type": "playlist",
+        "id": "PLGjplNEQ1it8-0CmoljS5yeV-GlKSUEt0"
+      }
+    ]
+  },
+  {
+    "slug": "java",
+    "title": "Java",
+    "description": "Learn Java from the basics.",
+    "resources": [
+      {
+        "title": "Java Course",
+        "channel": "Naveen Reddy",
+        "level": "Beginner",
+        "type": "playlist",
+        "id": "PLsyeobzWxl7pe_IiTfNyr55kwJPWbgxB5"
+      }
+    ]
+  },
+  {
+    "slug": "cpp",
+    "title": "C++",
+    "description": "C++ basics for problem solving.",
+    "resources": [
+      {
+        "title": "C++ Full Course",
+        "channel": "Programming with Mosh",
+        "level": "Beginner",
+        "type": "video",
+        "id": "ZzaPdXTrSb8"
+      },
+      {
+        "title": "C++ Full Course",
+        "channel": "Bro Code",
+        "level": "Beginner",
+        "type": "video",
+        "id": "-TkoO8Z07hI"
+      }
+    ]
+  },
+  {
+    "slug": "dsa",
+    "title": "DSA",
+    "description": "Data structures and algorithms for interviews.",
+    "resources": [
+      {
+        "title": "DSA Playlist",
+        "channel": "Apna College",
+        "level": "Beginner",
+        "type": "playlist",
+        "id": "PLfqMhTWNBTe137I_EPQd34TsgV6IO55pt"
+      },
+      {
+        "title": "DSA Playlist",
+        "channel": "Striver",
+        "level": "Intermediate",
+        "type": "playlist",
+        "id": "PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz"
+      }
+    ]
+  },
+  {
+    "slug": "sql",
+    "title": "SQL",
+    "description": "Learn to work with databases.",
+    "resources": [
+      {
+        "title": "SQL Tutorial",
+        "channel": "Programming with Mosh",
+        "level": "Beginner",
+        "type": "video",
+        "id": "7S_tz1z_5bA"
+      },
+      {
+        "title": "SQL Tutorial",
+        "channel": "Apna College",
+        "level": "Beginner",
+        "type": "video",
+        "id": "hlGoQC332VM"
+      }
+    ]
+  },
+  {
+    "slug": "machine-learning",
+    "title": "Machine Learning",
+    "description": "Learn machine learning by building projects.",
+    "resources": [
+      {
+        "title": "Machine Learning Projects",
+        "channel": "Smitha Kolan",
+        "level": "Intermediate",
+        "type": "playlist",
+        "id": "PLVBat3Ko2nN8_Gt9olxVnDR-ndGPimb1a"
+      }
+    ]
+  }
+]
