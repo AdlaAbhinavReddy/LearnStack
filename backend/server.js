@@ -6,12 +6,14 @@ require("dotenv").config();
 const roadmaps = require("./roadmaps.json");
 
 const app = express();
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 const API_KEY = process.env.YOUTUBE_API_KEY;
 
 const FALLBACK_THUMB = "https://placehold.co/320x180?text=No+Thumbnail";
 
-app.use(cors());
+app.use(cors({
+  origin: ["http://localhost:5173", process.env.FRONTEND_URL],
+}));
 app.use(express.json());
 
 // send all topics

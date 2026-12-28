@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { useParams, Link } from "react-router-dom";
 import PlaylistCard from "../components/PlaylistCard.jsx";
+import "./Roadmap.css";
 
 function Roadmap() {
   const { slug } = useParams();
@@ -49,7 +50,7 @@ function Roadmap() {
 
   return (
     <div>
-      <Link to="/">&larr; All topics</Link>
+      <Link to="/" className="previous-navigation">&larr; All topics</Link>
 
       <h2 className="mt-3">{topic.title}</h2>
       <p className="text-muted">{topic.description}</p>
