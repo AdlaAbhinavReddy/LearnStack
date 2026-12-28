@@ -7,7 +7,7 @@ function Home() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("/api/roadmaps")
+    fetch(`${import.meta.env.VITE_API_URL}/api/roadmaps`)
       .then((res) => res.json())
       .then((data) => {
         setTopics(data);

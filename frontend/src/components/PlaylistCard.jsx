@@ -7,7 +7,7 @@ function PlaylistCard({ resource }) {
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
-    fetch("/api/resource/" + resource.type + "/" + resource.id)
+    fetch(`${import.meta.env.VITE_API_URL}/api/resource/${resource.type}/${resource.id}`)
       .then((res) => {
         if (!res.ok) {
           throw new Error("failed");
