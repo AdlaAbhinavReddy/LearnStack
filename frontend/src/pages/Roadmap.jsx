@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { useParams, Link } from "react-router-dom";
 import PlaylistCard from "../components/PlaylistCard.jsx";
-import "./Roadmap.css";
 
 function Roadmap() {
   const { slug } = useParams();
@@ -12,7 +11,7 @@ function Roadmap() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch(`${import.meta.env.VITE_API_URL}/api/roadmaps`)
+    fetch("/api/roadmaps")
       .then((res) => res.json())
       .then((data) => {
         const found = data.find((item) => item.slug === slug);
@@ -37,7 +36,9 @@ function Roadmap() {
     return (
       <div>
         <p>Topic not found.</p>
-        <Link to="/">Go back home</Link>
+        <Link to="/" className="back-link">
+          Go back home
+        </Link>
       </div>
     );
   }
@@ -50,13 +51,15 @@ function Roadmap() {
 
   return (
     <div>
-      <Link to="/" className="previous-navigation">&larr; All topics</Link>
+      <Link to="/" className="back-link">
+        ← All topics
+      </Link>
 
-      <h2 className="mt-3">{topic.title}</h2>
-      <p className="text-muted">{topic.description}</p>
+      <h2 className="page-title mt-3">{topic.title}</h2>
+      <p className="page-subtitle">{topic.description}</p>
 
       {topic.practice && (
-        <div className="alert alert-info">
+        <div className="practice-box">
           Practice:{" "}
           <a href={topic.practice.url} target="_blank" rel="noreferrer">
             {topic.practice.title}
@@ -78,14 +81,12 @@ function Roadmap() {
         </select>
       </div>
 
-      {resources.length === 0 && (
-        <p>No resources for this level yet.</p>
-      )}
+      {resources.length === 0 && <p>No resources for this level yet.</p>}
 
-      <div className="row">
+      <div className="row g-3">
         {resources.map((item, index) => (
-          <div className="col-md-4 mb-4" key={item.id}>
-            <p className="fw-bold mb-1">Step {index + 1}</p>
+          <div className="col-md-6" key={item.id}>
+            <p className="step-label">Step {index + 1}</p>
             <PlaylistCard resource={item} />
           </div>
         ))}

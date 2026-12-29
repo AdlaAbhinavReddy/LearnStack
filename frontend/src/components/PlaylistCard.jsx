@@ -7,7 +7,7 @@ function PlaylistCard({ resource }) {
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
-    fetch(`${import.meta.env.VITE_API_URL}/api/resource/${resource.type}/${resource.id}`)
+    fetch("/api/resource/" + resource.type + "/" + resource.id)
       .then((res) => {
         if (!res.ok) {
           throw new Error("failed");
@@ -32,20 +32,12 @@ function PlaylistCard({ resource }) {
     thumbnail = info.thumbnail;
   }
 
-  // different colour for each level
-  let badgeClass = "bg-success";
-  if (resource.level === "Intermediate") {
-    badgeClass = "bg-warning text-dark";
-  } else if (resource.level === "Advanced") {
-    badgeClass = "bg-danger";
-  }
-
   return (
-    <div className="card h-100">
+    <div className="card-box">
       <a href={link} target="_blank" rel="noreferrer">
         <img
           src={thumbnail}
-          className="card-img-top"
+          className="thumb"
           alt={resource.title}
           onError={(e) => {
             e.target.onerror = null;
@@ -53,26 +45,22 @@ function PlaylistCard({ resource }) {
           }}
         />
       </a>
-      <div className="card-body">
-        <span className={"badge mb-2 " + badgeClass}>{resource.level}</span>
-        <h5 className="card-title">{resource.title}</h5>
-        <p className="card-text text-muted">by {resource.channel}</p>
 
-        {failed && (
-          <p className="text-danger small">
-            Could not load details, but the link still works.
-          </p>
-        )}
+      <span className={"level-badge level-" + resource.level}>
+        {resource.level}
+      </span>
+      <h3>{resource.title}</h3>
+      <p className="card-desc">by {resource.channel}</p>
 
-        <a
-          href={link}
-          target="_blank"
-          rel="noreferrer"
-          className="btn btn-outline-primary"
-        >
-          Watch on YouTube
-        </a>
-      </div>
+      {failed && (
+        <p className="text-danger small">
+          Could not load details, but the link still works.
+        </p>
+      )}
+
+      <a href={link} target="_blank" rel="noreferrer" className="btn-brown">
+        Watch on YouTube →
+      </a>
     </div>
   );
 }

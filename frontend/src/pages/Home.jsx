@@ -7,7 +7,7 @@ function Home() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch(`${import.meta.env.VITE_API_URL}/api/roadmaps`)
+    fetch("/api/roadmaps")
       .then((res) => res.json())
       .then((data) => {
         setTopics(data);
@@ -29,25 +29,21 @@ function Home() {
 
   return (
     <div>
-      <h2>Pick a topic</h2>
-      <p className="text-muted">
+      <h2 className="page-title">Pick a topic</h2>
+      <p className="page-subtitle">
         Free playlists and videos for beginners, all in one place.
       </p>
 
-      <div className="row">
+      <div className="row g-3">
         {topics.map((topic) => (
-          <div className="col-md-4 mb-4" key={topic.slug}>
-            <div className="card h-100">
-              <div className="card-body">
-                <h5 className="card-title">{topic.title}</h5>
-                <p className="card-text">{topic.description}</p>
-                <p className="text-muted small">
-                  {topic.resources.length} resources
-                </p>
-                <Link to={"/roadmap/" + topic.slug} className="btn btn-primary">
-                  View Roadmap
-                </Link>
-              </div>
+          <div className="col-md-6" key={topic.slug}>
+            <div className="card-box">
+              <h3>{topic.title}</h3>
+              <p className="card-desc">{topic.description}</p>
+              <p className="card-meta">{topic.resources.length} resources</p>
+              <Link to={"/roadmap/" + topic.slug} className="btn-brown">
+                View Roadmap →
+              </Link>
             </div>
           </div>
         ))}
